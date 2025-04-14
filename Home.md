@@ -13,4 +13,4 @@ Este repositório contém a API RESTful do sistema **IF-Eventos**, responsável 
 
 ## [🔧 Tecnologias](https://github.com/Tiago-B-Tavares/IF-Eventos-Backend/wiki/Tecnologias-utilizadas)
 ## [📌 Funcionalidades](https://github.com/Tiago-B-Tavares/IF-Eventos-Backend/wiki/Funcionalidades-Principais)
-## [📦 Como rodar localmente](dsd)
+## [📦 Como Executar]()
