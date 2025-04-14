@@ -1,1 +1,1 @@
-Seja bem-vindo(a) a Wiki!
+# Seja bem-vindo(a) a Wiki!
