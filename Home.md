@@ -11,6 +11,6 @@
 
 Este repositório contém a API RESTful do sistema **IF-Eventos**, responsável por autenticação, manipulação de dados e regras de negócio. Integra QR Code, biometria e geolocalização para controle de frequência em atividades.
 
-## [🔧 Tecnologias](dsd)
+## [🔧 Tecnologias](https://github.com/Tiago-B-Tavares/IF-Eventos-Backend/wiki/Tecnologias-utilizadas)
 ## [📌 Funcionalidades](dsd)
 ## [📦 Como rodar localmente](dsd)
