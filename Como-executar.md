@@ -26,7 +26,7 @@ JWT_SECRET="sua_chave_secreta"
 Certifique-se de que você possui um banco PostgreSQL criado com o nome `ifeventos` ou atualize o nome no DATABASE_URL do .env
 
 ###  4. Execute as migrações para criar as tabelas no banco
-npx prisma migrate dev
+``npx prisma migrate dev``
 
 ###  5. Rode o servidor em modo desenvolvimento
 
